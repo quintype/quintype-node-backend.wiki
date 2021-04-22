@@ -5,7 +5,7 @@ Release Notes
 
 | Sno |Date| Library |version|
 |-----|----|----------------|---------|
-| 1 | 22-04-2021 | @quintype/backend  | v1.4.0|
+| 1 | 22-04-2021 | @quintype/backend  | v1.24.2|
 
 
 
